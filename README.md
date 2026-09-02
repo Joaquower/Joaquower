@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hola, soy Joaquín 👋
 
-<!--
-**Joaquower/Joaquower** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniero de software especializado en aplicaciones móviles.
 
-Here are some ideas to get you started:
+## Tecnologías
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- React Native y Expo
+- TypeScript
+- iOS y Android
+- Java y Spring Boot
+- AWS y Google Cloud
+
+## Proyectos destacados
+
+- 📱 Aplicaciones móviles multiplataforma
+- 🤖 Automatizaciones y agentes con IA
+- 🌐 Plataformas web para seguimiento de proyectos
+
+## Contacto
+
+[LinkedIn](TU_ENLACE) · [Portafolio](TU_ENLACE)
